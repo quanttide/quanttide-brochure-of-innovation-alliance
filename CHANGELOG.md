@@ -6,6 +6,7 @@
 
 ### 新增
 
+- 新增《招聘标准》（`qtrecurit/criteria.md`）：合并技术序列考核与面试标准。
 - 新增《考核方式》（`qtrecurit/assessment.md`）：按标准模式、众包模式、课堂模式三种模式重写考核设计理由与统一标准，取代《为什么这样选拔》。
 - 新增《SVIP 特权》（`qtacademy/svip.md`）：说明 SVIP 在实训基地的否决权适用范围与边界。
 
@@ -23,6 +24,7 @@
 
 ### 移除
 
+- 删除 `qtrecurit/tech-sequence.md`、`qtrecurit/interview.md`，内容并入 `criteria.md`。
 - 删除 `qtrecurit/why.md`，内容重写为 `assessment.md`。
 - 删除 `qtrecurit/what.md`、`who.md`、`how.md`、`where.md`、`when.md`，内容并入 `index.md` 与 `assessment.md`。
 - 《SVIP 特权》移交实训基地第二大脑：`qtacademy/svip.md` 移入 `quanttide-brochure-of-training-base` 的 `default/svip.md`，本仓不再保留。
