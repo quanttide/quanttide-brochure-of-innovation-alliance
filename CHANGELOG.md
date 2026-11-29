@@ -4,38 +4,25 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-30
+
 ### 新增
 
-- 新增《报名方式》（`qtrecurit/applyment.md`）：自《量潮招聘考核方案》独立成篇，含邮件、简历、自荐信、工作计划书与后续流程。
-- 新增《招聘标准》（`qtrecurit/criteria.md`）：合并技术序列考核与面试标准。
-- 新增《考核方式》（`qtrecurit/assessment.md`）：按标准模式、众包模式、课堂模式三种模式重写考核设计理由与统一标准，取代《为什么这样选拔》。
-- 新增《SVIP 特权》（`qtacademy/svip.md`）：说明 SVIP 在实训基地的否决权适用范围与边界。
+- 《考核方案》（`qtrecurit/assessment.md`）：标准模式、众包模式、课堂模式三种模式，含各模式要求、审议者与众包录取资格。
+- 《报名方式》（`qtrecurit/applyment.md`）：邮件投递、简历、自荐信、工作计划书与后续流程。
+- 《招聘标准》（`qtrecurit/criteria.md`）：技术序列的能力要求、AI 传声筒拒录标准、面试评级与隐形门槛。
+- 《招聘反作弊》（`qtrecurit/anti-cheating.md`）：作弊行为的判断与处理政策（自量潮科技宣传册迁入）。
 
 ### 变更
 
-- 《考核方案》众包模式审议者改为公司代表大会；课堂模式改为在量潮课堂Lite（lite.class.quanttide.com）任选一个标准课程；《选拔方式》同步。
-- 《考核方案》课堂模式改为在课堂 Lite 任选一个标准课程，删除浙理工来源与 2–3 个月周期；《选拔方式》同步。
-- 《量潮招聘考核方案》改题为《考核方案》。
-- 《量潮招聘考核方案》移除报名方式，改由 `applyment.md` 承接；`index.md`「怎么加入公司」链接同步。
-- 《考核方式》展开自荐信要求：补充对 AI 原生组织的理解与自身角色说明。
-- 《考核方式》改题为《量潮招聘考核方案》。
-- 《考核方式》自荐信要求改为说明如何理解 AI 原生组织及自己的角色。
-- 《考核方式》扩写报名方式：补充邮件、简历、自荐信、工作计划书与后续流程的具体要求。
-- 《考核方式》「流程」与「考核标准」改为「报名方式」：邮件标题为「模式+姓名」，附件包含简历、自荐信与工作计划书，发送至 recurit@quanttide.cn，收到回复后邀请进入飞书交流群；《选拔方式》同步。
-- 《考核方式》与《选拔方式》把审议者写入各模式，删除独立的审议单位小节。
-- 《考核方式》修正审议单位：标准模式为公司、联盟代表大会与创始人（不含实训基地），众包模式为公司；补充众包录取资格（1 个有效推荐获实训基地面试资格，10 个获公司面试资格）；《选拔方式》同步。
-- 《考核方式》删除规则以外的说明性文字，只保留三种模式、流程与考核标准。
-- 《选拔方式是什么》《谁在参与》《怎么加入公司》《在哪里进行》《什么时候进行》合并进 `qtrecurit/index.md` 与 `qtrecurit/assessment.md`：三种模式、谁在参与、加入流程、线上空间、招聘节奏归入 index，考核标准归入 assessment。
-- `qtrecurit/why.md` 重写为 `qtrecurit/assessment.md`，README 与 `qtrecurit/index.md` 链接同步。
-- 《选拔方式是什么》移除创始人项目的详细介绍，项目信息保留在《考核方式》与《在哪里进行》。
-- 《选拔方式是什么》渠道选择建议由列表改为分渠道段落，逐条说明各渠道适合的申请人。
+- 《选拔方式》（`qtrecurit/index.md`）按三种模式重写：合并原 what / who / how / where / when 内容，覆盖模式、参与角色、加入流程、线上空间与招聘节奏。
+- `README.md` 目录与 `TODO.md` 同步新的文档结构。
 
 ### 移除
 
+- 删除 `qtrecurit/why.md`、`what.md`、`who.md`、`how.md`、`where.md`、`when.md`，内容并入 `index.md` 与 `assessment.md`。
 - 删除 `qtrecurit/tech-sequence.md`、`qtrecurit/interview.md`，内容并入 `criteria.md`。
-- 删除 `qtrecurit/why.md`，内容重写为 `assessment.md`。
-- 删除 `qtrecurit/what.md`、`who.md`、`how.md`、`where.md`、`when.md`，内容并入 `index.md` 与 `assessment.md`。
-- 《SVIP 特权》移交实训基地第二大脑：`qtacademy/svip.md` 移入 `quanttide-brochure-of-training-base` 的 `default/svip.md`，本仓不再保留。
+- 实训基地宣传材料（含《SVIP 特权》）移交 `quanttide-brochure-of-training-base`，本仓不再保留 `qtacademy/`。
 
 ## [0.0.1] - 2026-10-17
 
