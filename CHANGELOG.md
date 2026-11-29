@@ -4,19 +4,21 @@
 
 ## [Unreleased]
 
-### 移除
-
-- 《SVIP 特权》移交实训基地第二大脑：`qtacademy/svip.md` 移入 `quanttide-brochure-of-training-base` 的 `default/svip.md`，本仓不再保留。
-
 ### 新增
 
+- 新增《考核方式》（`qtrecurit/assessment.md`）：按标准模式、众包模式、课堂模式三种模式重写考核设计理由与统一标准，取代《为什么这样选拔》。
 - 新增《SVIP 特权》（`qtacademy/svip.md`）：说明 SVIP 在实训基地的否决权适用范围与边界。
 
 ### 变更
 
-- 《SVIP 特权》自 `data/context/qtacademy/bylaw/svip.md` 迁入；暂不具备制定章程的条件，先作为宣传材料整理。
-- 《选拔方式是什么》移除创始人项目的详细介绍，项目信息保留在《为什么这样选拔》与《在哪里进行》。
+- `qtrecurit/why.md` 重写为 `qtrecurit/assessment.md`，README 与 `qtrecurit/index.md` 链接同步。
+- 《选拔方式是什么》移除创始人项目的详细介绍，项目信息保留在《考核方式》与《在哪里进行》。
 - 《选拔方式是什么》渠道选择建议由列表改为分渠道段落，逐条说明各渠道适合的申请人。
+
+### 移除
+
+- 删除 `qtrecurit/why.md`，内容重写为 `assessment.md`。
+- 《SVIP 特权》移交实训基地第二大脑：`qtacademy/svip.md` 移入 `quanttide-brochure-of-training-base` 的 `default/svip.md`，本仓不再保留。
 
 ## [0.0.1] - 2026-10-17
 

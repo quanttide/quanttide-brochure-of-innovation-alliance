@@ -10,7 +10,7 @@
 
 - 招聘
   - [选拔方式](qtrecurit/index.md)
-  - [为什么这样选拔](qtrecurit/why.md)
+  - [考核方式](qtrecurit/assessment.md)
   - [选拔方式是什么](qtrecurit/what.md)
   - [谁在参与](qtrecurit/who.md)
   - [怎么加入公司](qtrecurit/how.md)
