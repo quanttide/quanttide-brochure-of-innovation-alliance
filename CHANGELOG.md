@@ -11,6 +11,7 @@
 
 ### 变更
 
+- 《考核方式》删除规则以外的说明性文字，只保留三种模式、流程与考核标准。
 - 《选拔方式是什么》《谁在参与》《怎么加入公司》《在哪里进行》《什么时候进行》合并进 `qtrecurit/index.md` 与 `qtrecurit/assessment.md`：三种模式、谁在参与、加入流程、线上空间、招聘节奏归入 index，考核标准归入 assessment。
 - `qtrecurit/why.md` 重写为 `qtrecurit/assessment.md`，README 与 `qtrecurit/index.md` 链接同步。
 - 《选拔方式是什么》移除创始人项目的详细介绍，项目信息保留在《考核方式》与《在哪里进行》。
