@@ -9,7 +9,7 @@
 ## 目录
 
 - 招聘
-  - [量潮招聘](qtrecurit/index.md)
+  - [简介](qtrecurit/index.md)
   - [考核方案](qtrecurit/assessment.md)
   - [岗位列表](qtrecurit/positions.md)
   - [报名方式](qtrecurit/applyment.md)
