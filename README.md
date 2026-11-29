@@ -11,6 +11,7 @@
 - 招聘
   - [选拔方式](qtrecurit/index.md)
   - [考核方式](qtrecurit/assessment.md)
+  - [报名方式](qtrecurit/applyment.md)
   - [招聘反作弊](qtrecurit/anti-cheating.md)
   - [招聘标准](qtrecurit/criteria.md)
 
