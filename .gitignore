@@ -46,3 +46,6 @@ Thumbs.db
 .ruff_cache/
 .pytest_cache/
 docs/_build/
+
+# MyST
+_build/

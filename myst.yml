@@ -1,0 +1,26 @@
+version: 1
+project:
+  title: 量潮联盟宣传册
+  description: 量潮联盟宣传册——联盟主体的对外宣传与介绍材料
+  keywords: [量潮, 联盟, 宣传册, 招聘]
+  authors:
+    - name: 量潮科技
+  license: CC-BY-4.0
+  toc:
+    - file: README.md
+    - title: 招聘
+      children:
+        - file: qtrecurit/index.md
+          title: 简介
+        - file: qtrecurit/assessment.md
+          title: 考核方案
+        - file: qtrecurit/positions.md
+          title: 岗位列表
+        - file: qtrecurit/applyment.md
+          title: 报名方式
+        - file: qtrecurit/anti-cheating.md
+          title: 招聘反作弊
+        - file: qtrecurit/criteria.md
+          title: 招聘标准
+site:
+  template: book-theme
