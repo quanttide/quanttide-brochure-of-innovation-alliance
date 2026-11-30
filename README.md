@@ -13,7 +13,6 @@
   - [考核方案](qtrecurit/assessment.md)
   - [岗位列表](qtrecurit/positions.md)
   - [报名方式](qtrecurit/applyment.md)
-  - [招聘反作弊](qtrecurit/anti-cheating.md)
   - [招聘标准](qtrecurit/criteria.md)
 
 ## 许可
