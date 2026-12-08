@@ -14,4 +14,4 @@
 
 ### 课堂模式
 
-候选人在量潮课堂Lite（lite.class.quanttide.com）任选一个标准课程，学习并交付成果，成果必须包含自己的创造。审议者：实训基地代表大会。
+候选人在量潮课堂Lite（lite.class.quanttide.com）任选一个课程，完成一个完整的作品，即可有机会选拔为班委，带领其他人一起学习。报名入口：recurit@quanttide.cn。审议者：对应班级的代表大会。
